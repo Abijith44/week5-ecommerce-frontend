@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/week5-ecommerce-frontend/static/css/main.fa3ae516.css",
+    "main.js": "/week5-ecommerce-frontend/static/js/main.5871b943.js",
+    "index.html": "/week5-ecommerce-frontend/index.html",
+    "main.fa3ae516.css.map": "/week5-ecommerce-frontend/static/css/main.fa3ae516.css.map",
+    "main.5871b943.js.map": "/week5-ecommerce-frontend/static/js/main.5871b943.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fa3ae516.css",
+    "static/js/main.5871b943.js"
+  ]
+}
